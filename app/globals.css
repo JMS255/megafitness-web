@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #0B0F2E;
+  --color-navy-800: #101735;
+  --color-navy-700: #171f45;
+  --color-gold: #F5B000;
+  --color-gold-600: #D49500;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #0B0F2E;
+  color: white;
+}
